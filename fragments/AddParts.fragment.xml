@@ -1,0 +1,28 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+
+    <Dialog id="_IDGenDialog"
+        title="Add Product"
+        draggable="true"
+        resizable="true">
+
+        <VBox id="_IDGenVBox" class="sapUiSmallMargin">
+
+            <Label id="_IDGenLabel" text="Name" />
+            <Input id="NameInput" showValueHelp="true" valueHelpRequest="onValueHelpName" />
+
+            <Label id="_IDGenLabel1" text="Rating" />
+            <Input id="RatingInput" showValueHelp="true" valueHelpRequest="onValueHelpRating" />
+
+        </VBox>
+
+        <beginButton>
+            <Button id="_IDGenButton2" text="OK" press="onOkPress" />
+        </beginButton>
+
+        <endButton>
+            <Button id="_IDGenButton3" text="Cancel" press="onCancelPress" />
+        </endButton>
+
+    </Dialog>
+
+</core:FragmentDefinition>
